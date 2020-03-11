@@ -103,7 +103,18 @@ OUTPUT:
 Task-5:Pick  any  dataset  from  the  dataset  sheet  in  the  class  sheet  or  online  which includes both numeric and non-numeric features a.  Perform  exploratory  data  analysis  on  the  data  set  andplot  different patterns(like Handling null values, removing the features notcorrelated to the target class, encoding the categorical features, ...) b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the chosen data set and report which classifier gives better result.
 
 Approach:
+1.Import all the libraries required.
+2.Read the csv file which has both numeric data and non-numeric data
+3.Check the non numeric data from the given data
+4.Using laberal encoder to conver non-numeric data to numeric data
+5.Fill the null values with the mean value by adding data.
+6.Dropping the prediction value and use the build in function for splitting the train data.
+7.Apply Navi Bayes classifier, K-neighbour classifier and SVM classifier
 
+CODE:
+
+
+OUTPUT:
 
 
 Task-6:Choose  any  dataset  of  your  choice.  Apply  K-means  on  the  dataset  and visualize the clusters using matplotlib or seaborn.a. Report which K is the best using the elbow method.b.  Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised approaches (before applying clustering cleanthe data set with the EDA learned in the class)
