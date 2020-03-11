@@ -100,6 +100,84 @@ CODE:
 OUTPUT:
 
 
+Task-5:Pick  any  dataset  from  the  dataset  sheet  in  the  class  sheet  or  online  which includes both numeric and non-numeric features a.  Perform  exploratory  data  analysis  on  the  data  set  andplot  different patterns(like Handling null values, removing the features notcorrelated to the target class, encoding the categorical features, ...) b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the chosen data set and report which classifier gives better result.
+
+Approach:
+
+
+
+Task-6:Choose  any  dataset  of  your  choice.  Apply  K-means  on  the  dataset  and visualize the clusters using matplotlib or seaborn.a. Report which K is the best using the elbow method.b.  Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised approaches (before applying clustering cleanthe data set with the EDA learned in the class)
+
+Approach:
+1.Import all the libraries which are required.
+2.Read the dataset from the csv file
+3.preprocess the data and plot the graph.
+4.Use the elbow methods to know the number of clusters
+5.Apply the k-means and silhouette score
+6.plot the graph and using using elbow method to title.
+7.No.of clusters for label and wcss and show the output.
+
+
+CODE:
+
+
+
+
+
+OUTPUT:
+
+
+
+Task-7
+Write a program in which take an Input file, use the simple approach below to summarize a text file:Link to input file: https://umkc.box.com/s/7by0f4540cdbdp3pm60h5fxxffefsvrwa. Read the data from a file.b. Tokenize the text into words and apply lemmatization technique on each word.c. Find all the trigrams for the words.d. Extract the top 10 of the most repeated trigrams based on their count.e. Go through the text in the file.f. Find all the sentences with the most repeated tri-grams.g. Extract those sentences and concatenate.h. Print the concatenated result.
+
+Approach:
+1.Import all the required libraries
+2.Read the text from the URL
+3.Assign the parsed webpage the kill all the script and style elements and get the file then store the file.
+4.perform word tokenization and apply lemmatization technique on the each word.
+5.performing Trigram  on the lemmatization output.
+6.Fetching the top 10 trigrams based on their count.
+7.Getting the sentences using tokenization and create the Array to append the sentence.
+8.Iterate the sentences,trigrams,top 10 trigrams compare the each with the top 10 trigrams.
+9.Print the concatenated array.
+
+CODE:
+
+
+
+OUTPUT:
+
+
+
+Task-8
+Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model  using  RMSE  and  R2  and  also  report  if  you  saw  any  improvement before and after the EDA.
+
+Approach:
+1.Import all the required packages from libraries
+2.Read the dataset from the csv file
+3.Before applying the EDA store the quality set in one variable and drop the quality variable and store the data in the another variable.
+4.perform linear regression and store the output.
+5.Evaluate the performance
+6.After applying EDA train the data sets.
+7.Count the null values.Handling the missing value.Eliminate the least values from the sets.
+8.After perform the linear regression and store the output.
+9.Evaluate the performance
+
+CODE:
+
+
+
+
+
+
+
+OUTPUT:
+
+
+
+
+
 
 
  
